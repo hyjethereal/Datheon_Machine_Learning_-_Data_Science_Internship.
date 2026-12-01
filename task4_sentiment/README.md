@@ -117,7 +117,3 @@ Both models classified **6 of 9 (66.7%)** correctly.
 2. To test your own reviews, run `interactive_test()` in a new cell and type a review. Type `quit` to stop. You can also call `predict_sentiment("your text here")` directly.
 
 **Libraries:** pandas, numpy, scikit-learn, nltk, seaborn, matplotlib
-
-## Files
-- `sentiment.ipynb`: the full notebook with outputs and plots
-- `README.md`: this file
