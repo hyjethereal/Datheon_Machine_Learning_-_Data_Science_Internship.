@@ -90,7 +90,3 @@ For all three models the residuals (actual minus predicted) have a mean of about
 Open `task2.ipynb` in Google Colab or Jupyter and run all cells. The dataset loads from the URL above, so no extra files are needed.
 
 **Libraries:** pandas, numpy, scikit-learn, seaborn, matplotlib
-
-## Files
-- `regression.ipynb`: the full notebook with outputs and plots
-- `README.md`: this file
