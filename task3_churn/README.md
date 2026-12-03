@@ -114,7 +114,3 @@ Average tenure was **37.6 months** for customers who stayed and **18.0 months** 
 Open `task3.ipynb` in Google Colab or Jupyter and run all cells. The dataset loads from the URL above, so no extra files are needed. Colab normally has `xgboost` and `imbalanced-learn` installed. If either is missing, run `!pip install -q imbalanced-learn xgboost` first.
 
 **Libraries:** pandas, numpy, scikit-learn, imbalanced-learn, xgboost, seaborn, matplotlib
-
-## Files
-- `churn.ipynb`: the full notebook with outputs and plots
-- `README.md`: this file
